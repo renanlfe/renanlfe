@@ -14,7 +14,7 @@
 ## 📫 Contato
 
 [![Gmail Badge](https://img.shields.io/badge/-renan.infosystem@gmail.com-006bed?style=flat-square&logo=Gmail&logoColor=white&link=mailto:{renan.infosystem@gmail.com})](mailto:{renan.infosystem@gmail.com})
-[![Linkedin: Ellen](https://img.shields.io/badge/-renan.lf-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/renan.lf/)](https://www.linkedin.com/in/renan.lf/)
+[![Linkedin: Ellen](https://img.shields.io/badge/-renanlfe-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/renan.lf/)](https://www.linkedin.com/in/renanlfe/)
 
 
 ![Renan88 GitHub stats](https://github-readme-stats.vercel.app/api?username=renan88&show_icons=true&theme=radical)
